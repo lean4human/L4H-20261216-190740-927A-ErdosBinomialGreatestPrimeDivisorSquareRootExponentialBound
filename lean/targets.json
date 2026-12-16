@@ -9,5 +9,33 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261216-190740-927A-ErdosBinomialGreatestPrimeDivisorSquareRootExponentialBound",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "open-question",
+      "state": "preparing",
+      "target_digest": "b8e37cc294ce0ca339ab2d2019716b9ddabde0a16055d214db7a7a92a13d2a68",
+      "source": {
+        "revision": "5df73a365bf8bc65c1db975dc017942f807ee95e",
+        "path": "README.md",
+        "sha256": "7842367069894125c4e28212a491649a0a379d43f926ce2a89f2912f73de4081",
+        "authors": [
+          "Paul Erdős"
+        ],
+        "locator": "Printed p. 30 (PDF p. 6), equation (13). The range is carried over from the Sylvester–Schur paragraph on printed p. 29.",
+        "prior_credit": "Erdős gives the square-root exponential bound in equation (13) and relates it to gaps between consecutive primes. The preceding page records the Sylvester–Schur theorem and Erdős’s logarithmic bound."
+      },
+      "reading": {
+        "en": {
+          "statement": "Does there exist a real constant $c>0$ such that the following strict inequality holds for every admissible pair $(n,k)$?\n\n$$\nP\\!\\left(\\binom{n}{k}\\right)>\\min\\{n-k+1,\\exp(c\\sqrt{k})\\}\n$$",
+          "title": "Erdős’s square-root exponential bound for the greatest prime divisor of a binomial coefficient",
+          "value": "The target fixes the square-root scale in the exponential term while keeping the cutoff from the first integer in the numerator block."
+        },
+        "zh": {
+          "statement": "是否存在实常数 $c>0$，使下列严格不等式对每个满足条件的数对 $(n,k)$ 都成立？\n\n$$\nP\\!\\left(\\binom{n}{k}\\right)>\\min\\{n-k+1,\\exp(c\\sqrt{k})\\}\n$$",
+          "title": "埃尔德什关于二项式系数最大素因子的平方根指数下界猜想",
+          "value": "这个命题固定指数项的平方根尺度，并保留二项式系数分子连乘积首项给出的界。"
+        }
+      }
+    }
+  }
 }
